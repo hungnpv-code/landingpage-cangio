@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+@theme {
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-primary: #004349;
+  --color-secondary: #835400;
+  --color-secondary-container: #feb64d;
+  --color-surface: #eafdff;
+  --color-on-surface: #002023;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-container: #714800;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-surface text-on-surface;
+  }
+}
+
+.editorial-shadow {
+  box-shadow: 0 12px 40px rgba(0, 32, 35, 0.06);
+}
+
+.frosted-glass {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+}
